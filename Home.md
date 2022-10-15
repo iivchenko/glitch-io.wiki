@@ -63,6 +63,7 @@ Implement game package upload and download for different platforms
 * Exend deployment pipeline
 ### Links
 * [Blazor file upload](https://learn.microsoft.com/en-us/aspnet/core/blazor/file-uploads?view=aspnetcore-6.0&pivots=server)
+* [Another Blazor file upload](https://learn.microsoft.com/en-us/aspnet/core/mvc/models/file-uploads?view=aspnetcore-6.0)
 ## Milestone #X - Web Admin
 ### Goal
 Establish authorization, create admin's/moderator's tool
