@@ -34,7 +34,8 @@ Practice&Establish authentication
 * Implement simple Register functionality
 * Implement simple Login functionality
 ### Links
- * [Auth in Blazor WebAssembly](https://learn.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/?view=aspnetcore-6.0)
+* [Auth in Blazor WebAssembly](https://learn.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/?view=aspnetcore-6.0)
+* [State Mamagement in Blazor](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/app-state?view=aspnetcore-6.0)
 
 ## Milestone #3 - Game Service MVP
 ### Goal
