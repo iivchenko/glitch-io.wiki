@@ -33,7 +33,9 @@ Practice&Establish authentication
   * Use Table Storage
 * Implement simple Register functionality
 * Implement simple Login functionality
-	
+### Links
+ * [Auth in Blazor WebAssembly](https://learn.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/?view=aspnetcore-6.0)
+
 ## Milestone #3 - Game Service MVP
 ### Goal
 ### Tasks
