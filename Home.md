@@ -58,7 +58,8 @@ Implement game package upload and download for different platforms
   * Use File Storage
 * Extend Web App (upload/download)
 * Exend deployment pipeline
-
+### Links
+* [Blazor file upload](https://learn.microsoft.com/en-us/aspnet/core/blazor/file-uploads?view=aspnetcore-6.0&pivots=server)
 ## Milestone #X - Web Admin
 ### Goal
 Establish authorization, create admin's/moderator's tool
