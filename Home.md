@@ -73,3 +73,4 @@ Establish authorization, create admin's/moderator's tool
 * Implement web game play in the Browser
 * Implement Profile Avatar picture
 * Functional tests
+* send email when user profile created??
